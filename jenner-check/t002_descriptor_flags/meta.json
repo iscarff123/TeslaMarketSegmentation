@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_descriptor_flags",
+  "source_file": "Ian_Scarff_iie728_Project.sas",
+  "source_blob_sha": "17148650c0ffecfa35472bdc08534c4ecf3db666",
+  "source_commit": "aefe410094865542190d9a6e1958b25f7a2523b1",
+  "notes": "Descriptor flags (race, ESPN, next vehicle, Chick-fil-A) cleaned as in the original, then PROC FREQ with the binary/new-used formats. Mock datalines replace the infile."
+}

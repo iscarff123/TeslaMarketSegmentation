@@ -1,0 +1,131 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock respondents stand in for the fixed-column Experian file read by the original infile */
+5          data rawDescripters;
+6          input myid Racewhite Raceblack Raceasian Raceother espn nextNew nextUsed chickfila;
+7          datalines;
+88         ;
+89         run;
+
+NOTE: The data set WORK.RAWDESCRIPTERS has 80 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         /* Now clean up Descripter variables */
+92         data DiscriptersCleaning;
+93         set rawDescripters;
+94
+95         /*Race */
+96         if Racewhite = . then RaceWhite = 0;
+97         if Raceblack = . then Raceblack = 0;
+98         if Raceasian = . then Raceasian = 0;
+99         if Raceother = . then Raceother = 0;
+100
+101        /* Watch ESPN in last 7 days */
+102        if espn = . then espn = 0;
+103
+104        /* Next Vehicle*/
+105        if nextNew = 1 then NextVehicle = 1;
+106        if nextUsed = 1 then NextVehicle = 0;
+107
+108        /* Visited Chick-Fil-A */
+109        if chickfila = . then chickfila = 0;
+110
+111        run;
+
+NOTE: There were 80 observations read from the data set WORK.RAWDESCRIPTERS.
+NOTE: The data set WORK.DISCRIPTERSCLEANING has 80 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+112
+113        data Descripters;
+114        set DiscriptersCleaning;
+115        keep myid Raceasian Raceblack Raceother Racewhite NextVehicle chickfila espn;
+116
+117        label Raceasian = "Race = Asian";
+118        label Raceblack = "Race = Black";
+119        label Racewhite = "Race = White";
+120        label Raceother = "Race = Other";
+121        label NextVehicle = "Next vehicle is new or used?";
+122        label chickfila = "Visited Chick-Fil-A";
+123        label espn = "Watch ESPN in the last 7 days?";
+124        run;
+
+NOTE: There were 80 observations read from the data set WORK.DISCRIPTERSCLEANING.
+NOTE: The data set WORK.DESCRIPTERS has 80 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+125
+126
+127
+128        /* Create various formats */
+129        proc format;
+130        value GenderScale 0 = "Male"
+131        				  1 = "Female";
+132        run;
+NOTE: Format GENDERSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+133
+134        proc format;
+135        value fivescale 5 = "agree alot"
+136        				4 = "agree a little"
+137        				3 = "neither agree nor disagree"
+138        				2 = "disagree a little"
+139        				1 = "disagree alot";
+140        run;
+NOTE: Format FIVESCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+141
+142        proc format;
+143        value Binaryscale 0 = "No"
+144        				  1 = "Yes";
+145        run;
+NOTE: Format BINARYSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+146
+147        proc format;
+148        value NewUsedScale 0 = "Used"
+149        				   1 = "New";
+150        run;
+NOTE: Format NEWUSEDSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+151
+152
+153
+154        proc freq data=Descripters;
+155        format Raceasian Raceblack Raceother Racewhite chickfila espn Binaryscale.;
+156        format NextVehicle NewUsedScale.;
+157        tables Raceasian Raceblack Raceother Racewhite NextVehicle chickfila espn;
+158        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

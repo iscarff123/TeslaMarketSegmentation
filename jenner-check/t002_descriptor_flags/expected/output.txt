@@ -1,0 +1,61 @@
+                                                   The Jenner System               20:03 Monday, December 14, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                      Race = Asian
+
+                                                                   Cumulative    Cumulative
+                             Raceasian    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 58       72.50            58        72.50
+                             Yes                22       27.50            80       100.00
+
+                                                      Race = Black
+
+                                                                   Cumulative    Cumulative
+                             Raceblack    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 68       85.00            68        85.00
+                             Yes                12       15.00            80       100.00
+
+                                                      Race = Other
+
+                                                                   Cumulative    Cumulative
+                             Raceother    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 59       73.75            59        73.75
+                             Yes                21       26.25            80       100.00
+
+                                                      Race = White
+
+                                                                   Cumulative    Cumulative
+                             Racewhite    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 55       68.75            55        68.75
+                             Yes                25       31.25            80       100.00
+
+                                              Next vehicle is new or used?
+
+                                                                    Cumulative    Cumulative
+                            NextVehicle    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Used                 29       53.70            29        53.70
+                            New                  25       46.30            54       100.00
+
+                                                 Frequency Missing = 26
+
+                                                  Visited Chick-Fil-A
+
+                                                                   Cumulative    Cumulative
+                             chickfila    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 50       62.50            50        62.50
+                             Yes                30       37.50            80       100.00
+
+                                            Watch ESPN in the last 7 days?
+
+                                                                Cumulative    Cumulative
+                               espn    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                               No            36       45.00            36        45.00
+                               Yes           44       55.00            80       100.00

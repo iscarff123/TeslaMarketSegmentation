@@ -1,0 +1,440 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock respondents stand in for the fixed-column Experian file read by the original infile */
+5          data rawDrivers;
+6          input myid familyLife_agree_alot familyLife_agree_little familyLife_neither familyLife_disagree_little familyLife_disagree_alot provide_agree_alot provide_agree_little provide_neither provide_disagree_little provide_disagree_alot familyHome_agree_alot familyHome_agree_little familyHome_neither familyHome_disagree_little familyHome_disagree_alot familyTime_agree_alot familyTime_agree_little familyTime_neither familyTime_disagree_little familyTime_disagree_alot luxury_agree_alot luxury_agree_little luxury_neither luxury_disagree_little luxury_disagree_alot new_agree_alot new_agree_little new_neither new_disagree_little new_disagree_alot tech_agree_alot tech_agree_little tech_neither tech_disagree_little tech_disagree_alot carLooks_agree_alot carLooks_agree_little carLooks_neither carLooks_disagree_little carLooks_disagree_alot;
+7          datalines;
+88         ;
+89         run;
+
+NOTE: The data set WORK.RAWDRIVERS has 80 observations and 41 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90         data rawClusters;
+91         input myid advLearn_agree_alot advLearn_agree_little advLearn_neither advLearn_disagree_little advLearn_disagree_alot gadgets_agree_alot gadgets_agree_little gadgets_neither gadgets_disagree_little gadgets_disagree_alot pollu_agree_alot pollu_agree_little pollu_neither pollu_disagree_little pollu_disagree_alot advSocialMedia_agree_alot advSocialMedia_agree_little advSocialMedia_neither advSocialMedia_disagree_little advSocialMedia_disagree_alot;
+92         datalines;
+173        ;
+174        run;
+
+NOTE: The data set WORK.RAWCLUSTERS has 80 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+175        data rawDescripters;
+176        input myid Racewhite Raceblack Raceasian Raceother espn nextNew nextUsed chickfila;
+177        datalines;
+258        ;
+259        run;
+
+NOTE: The data set WORK.RAWDESCRIPTERS has 80 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+260
+261        /* Now clean up the driver variables */
+262
+263        /* use an array to convert missing values to zeros */
+264        data DriverCleaning;
+265        set rawDrivers;
+266        array missing (8,5)
+267        familyLife_agree_alot
+268        familyLife_agree_little
+269        familyLife_neither
+270        familyLife_disagree_little
+271        familyLife_disagree_alot
+272        provide_agree_alot
+273        provide_agree_little
+274        provide_neither
+275        provide_disagree_little
+276        provide_disagree_alot
+277        familyHome_agree_alot
+278        familyHome_agree_little
+279        familyHome_neither
+280        familyHome_disagree_little
+281        familyHome_disagree_alot
+282        familyTime_agree_alot
+283        familyTime_agree_little
+284        familyTime_neither
+285        familyTime_disagree_little
+286        familyTime_disagree_alot
+287        luxury_agree_alot
+288        luxury_agree_little
+289        luxury_neither
+290        luxury_disagree_little
+291        luxury_disagree_alot
+292        new_agree_alot
+293        new_agree_little
+294        new_neither
+295        new_disagree_little
+296        new_disagree_alot
+297        tech_agree_alot
+298        tech_agree_little
+299        tech_neither
+300        tech_disagree_little
+301        tech_disagree_alot
+302        carLooks_agree_alot
+303        carLooks_agree_little
+304        carLooks_neither
+305        carLooks_disagree_little
+306        carLooks_disagree_alot;
+307
+308        /* Convert missing values to zeros */
+309        do i = 1 to 8;
+310        	do j = 1 to 5;
+311        		if missing(i,j) = . then missing(i,j) = 0;
+312        	end;
+313        end;
+314
+315        /* Make an array for 8 variable sums */
+316        array mysum (8);
+317
+318        /*Make each variable, being sure to ignore zeroes and > 1*/
+319        do k = 1 to 8;
+320        	mysum(k) = missing(k,1) + missing(k,2) + missing(k,3) + missing(k,4) + missing(k,5);
+321        end;
+322
+323        /*Now if the variable is not zero or > 1 create var */
+324        array myvar(8);
+325        do m = 1 to 8;
+326        	if mysum(m) = 1 then
+327        		myvar(m) = (missing(m,1)*5) + (missing(m,2)*4) + (missing(m,3)*3) + (missing(m,4)*2) + (missing(m,5)*1);
+328        	else
+329        		myvar(m) = .;
+330        end;
+331
+332        /* Now make variable names pretty again*/
+333        familyLife = myvar(1);
+334        provide = myvar(2);
+335        familyHome = myvar(3);
+336        familyTime = myvar(4);
+337        luxury = myvar(5);
+338        new = myvar(6);
+339        tech = myvar(7);
+340        carLooks = myvar(8);
+341        run;
+WARNING: The array MISSING has the same name as a function. Parenthesized references to MISSING are array references, not function references, for the rest of the DATA step.
+
+NOTE: There were 80 observations read from the data set WORK.RAWDRIVERS.
+NOTE: The data set WORK.DRIVERCLEANING has 80 observations and 69 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+342
+343        /* Keep only the neccesary variables and give them labels */
+344        data drivers;
+345        set DriverCleaning;
+346        keep myid familyLife provide familyHome familyTime luxury new tech carLooks;
+347
+348        label familyLife = "Family life is the most important thing to me.";
+349        label provide = "I like to provide my children with things that I didn't have as a child.";
+350        label familyHome = "I like spending most of my time at home with my family.";
+351        label familyTime = "I enjoy spending time with my family.";
+352        label luxury = "I prefer driving luxury cars.";
+353        label new = "I normally buy brand new cars.";
+354        label tech = "The technologies offered in a car’s dashboard influences my decision to buy it.";
+355        label carLooks = "I choose a car mainly on the basis of looks.";
+356        run;
+
+NOTE: There were 80 observations read from the data set WORK.DRIVERCLEANING.
+NOTE: The data set WORK.DRIVERS has 80 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+357
+358
+359
+360        /* Now clean up the clustering variables */
+361
+362        /* use an array to convert missing values to zeros */
+363        data ClustersCleaning;
+364        set rawClusters;
+365        array missing (4,5)
+366        advLearn_agree_alot
+367        advLearn_agree_little
+368        advLearn_neither
+369        advLearn_disagree_little
+370        advLearn_disagree_alot
+371        gadgets_agree_alot
+372        gadgets_agree_little
+373        gadgets_neither
+374        gadgets_disagree_little
+375        gadgets_disagree_alot
+376        pollu_agree_alot
+377        pollu_agree_little
+378        pollu_neither
+379        pollu_disagree_little
+380        pollu_disagree_alot
+381        advSocialMedia_agree_alot
+382        advSocialMedia_agree_little
+383        advSocialMedia_neither
+384        advSocialMedia_disagree_little
+385        advSocialMedia_disagree_alot;
+386
+387        /* Convert missing values to zeros */
+388        do i = 1 to 4;
+389        	do j = 1 to 5;
+390        		if missing(i,j) = . then missing(i,j) = 0;
+391        	end;
+392        end;
+393
+394        /* Make an array for 5 variable sums */
+395        array mysum (5);
+396
+397        /*Make each variable, being sure to ignore zeroes and > 1*/
+398        do k = 1 to 4;
+399        	mysum(k) = missing(k,1) + missing(k,2) + missing(k,3) + missing(k,4) + missing(k,5);
+400        end;
+401
+402        /*Now if the variable is not zero or > 1 create var */
+403        array myvar(4);
+404        do m = 1 to 4;
+405        	if mysum(m) = 1 then
+406        		myvar(m) = (missing(m,1)*5) + (missing(m,2)*4) + (missing(m,3)*3) + (missing(m,4)*2) + (missing(m,5)*1);
+407        	else
+408        		myvar(m) = .;
+409        end;
+410
+411        /* Now make variable names pretty again*/
+412        advLearn = myvar(1);
+413        gadgets = myvar(2);
+414        pollution = myvar(3);
+415        advSocialMedia = myvar(4);
+416        run;
+WARNING: The array MISSING has the same name as a function. Parenthesized references to MISSING are array references, not function references, for the rest of the DATA step.
+
+NOTE: There were 80 observations read from the data set WORK.RAWCLUSTERS.
+NOTE: The data set WORK.CLUSTERSCLEANING has 80 observations and 38 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+417
+418        data Clusters;
+419        set ClustersCleaning;
+420        keep myid advLearn gadgets pollution advSocialMedia;
+421
+422        label advLearn = "Advertising helps me learn about the products companies have to offer.";
+423        label gadgets = "I love to buy new gadgets and appliances.";
+424        label pollution = "I am worried about pollution and congestion caused by cars.";
+425        label advSocialMedia = "I am more likely to purchase products I see advertised on a social media/networking website.";
+426        run;
+
+NOTE: There were 80 observations read from the data set WORK.CLUSTERSCLEANING.
+NOTE: The data set WORK.CLUSTERS has 80 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+427
+428
+429        /* Now clean up Descripter variables */
+430        data DiscriptersCleaning;
+431        set rawDescripters;
+432
+433        /*Race */
+434        if Racewhite = . then RaceWhite = 0;
+435        if Raceblack = . then Raceblack = 0;
+436        if Raceasian = . then Raceasian = 0;
+437        if Raceother = . then Raceother = 0;
+438
+439        /* Watch ESPN in last 7 days */
+440        if espn = . then espn = 0;
+441
+442        /* Next Vehicle*/
+443        if nextNew = 1 then NextVehicle = 1;
+444        if nextUsed = 1 then NextVehicle = 0;
+445
+446        /* Visited Chick-Fil-A */
+447        if chickfila = . then chickfila = 0;
+448
+449        run;
+
+NOTE: There were 80 observations read from the data set WORK.RAWDESCRIPTERS.
+NOTE: The data set WORK.DISCRIPTERSCLEANING has 80 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+450
+451        data Descripters;
+452        set DiscriptersCleaning;
+453        keep myid Raceasian Raceblack Raceother Racewhite NextVehicle chickfila espn;
+454
+455        label Raceasian = "Race = Asian";
+456        label Raceblack = "Race = Black";
+457        label Racewhite = "Race = White";
+458        label Raceother = "Race = Other";
+459        label NextVehicle = "Next vehicle is new or used?";
+460        label chickfila = "Visited Chick-Fil-A";
+461        label espn = "Watch ESPN in the last 7 days?";
+462        run;
+
+NOTE: There were 80 observations read from the data set WORK.DISCRIPTERSCLEANING.
+NOTE: The data set WORK.DESCRIPTERS has 80 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+463
+464
+465        /* Join tables around my_id. Sort them first */
+466
+467
+468        proc sort data=Drivers;
+469        by myid;
+470        proc sort data=Clusters;
+NOTE: There were 80 observations read from the data set WORK.DRIVERS.
+NOTE: The data set WORK.DRIVERS has 80 observations and 9 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+471        by myid;
+472        proc sort data=Descripters;
+NOTE: There were 80 observations read from the data set WORK.CLUSTERS.
+NOTE: The data set WORK.CLUSTERS has 80 observations and 5 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+473        by myid;
+474
+475        data DATA;
+NOTE: There were 80 observations read from the data set WORK.DESCRIPTERS.
+NOTE: The data set WORK.DESCRIPTERS has 80 observations and 8 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+476        merge  Drivers Clusters Descripters;
+477        by myid;
+478        run;
+
+NOTE: There were 80 observations read from the data set WORK.DRIVERS.
+NOTE: There were 80 observations read from the data set WORK.CLUSTERS.
+NOTE: There were 80 observations read from the data set WORK.DESCRIPTERS.
+NOTE: The data set WORK.DATA has 80 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+479
+480
+481        /* Create various formats */
+482        proc format;
+483        value GenderScale 0 = "Male"
+484        				  1 = "Female";
+485        run;
+NOTE: Format GENDERSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+486
+487        proc format;
+488        value fivescale 5 = "agree alot"
+489        				4 = "agree a little"
+490        				3 = "neither agree nor disagree"
+491        				2 = "disagree a little"
+492        				1 = "disagree alot";
+493        run;
+NOTE: Format FIVESCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+494
+495        proc format;
+496        value Binaryscale 0 = "No"
+497        				  1 = "Yes";
+498        run;
+NOTE: Format BINARYSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+499
+500        proc format;
+501        value NewUsedScale 0 = "Used"
+502        				   1 = "New";
+503        run;
+NOTE: Format NEWUSEDSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+504
+505
+506        /* Two factors are optimal */
+507        /* Output data */
+508        proc factor data = DATA out=DATA2 nfactors=2
+509        	maxiter = 100
+510        	method = principal
+511        	mineigen = 1
+512        	rotate = varimax
+513        	scree
+514        	score
+515        	print;
+516        	var familyLife provide familyHome familyTime luxury new tech carLooks;
+517        run;
+NOTE: PROCEDURE FACTOR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+518
+519
+520
+521        proc fastclus data=DATA2 maxclusters=4 out=myclus;
+522        var advLearn gadgets pollution advSocialMedia Factor1;
+523        run;
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+524
+525        /* Run means on descriptors */
+526        proc sort data=myclus;
+527        by cluster;
+528        proc means data=myclus;
+NOTE: There were 80 observations read from the data set WORK.MYCLUS.
+NOTE: The data set WORK.MYCLUS has 80 observations and 24 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+529        var Raceasian Raceblack Raceother Racewhite NextVehicle chickfila espn;
+530        by cluster;
+531        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T20:03:50.659534Z",
+  "_captured_run_id": "r_bec9fd3915224d569499a2f0110f8e9e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.RAWDESCRIPTERS has 80 observations and 9 variables.",
+    "NOTE: The data set WORK.DESCRIPTERS has 80 observations and 8 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

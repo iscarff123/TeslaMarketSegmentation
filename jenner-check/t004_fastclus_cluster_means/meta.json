@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_fastclus_cluster_means",
+  "source_file": "Ian_Scarff_iie728_Project.sas",
+  "source_blob_sha": "17148650c0ffecfa35472bdc08534c4ecf3db666",
+  "source_commit": "aefe410094865542190d9a6e1958b25f7a2523b1",
+  "notes": "Pipeline through PROC FACTOR output, PROC FASTCLUS with 4 clusters, and PROC MEANS of the descriptors by cluster. Mock datalines replace the infile."
+}

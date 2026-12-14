@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-12-14T20:03:50.659963Z",
+  "_captured_run_id": "r_0a89c2cf1c04470e899e2060ee72b709",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.DATA has 80 observations and 20 variables.",
+    "NOTE: PROCEDURE FACTOR used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ]
+}

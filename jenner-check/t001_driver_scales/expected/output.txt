@@ -1,0 +1,106 @@
+                                                   The Jenner System               20:03 Monday, December 14, 2026     1
+
+                                                   The FREQ Procedure
+
+                                    Family life is the most important thing to me.
+
+                                                                           Cumulative    Cumulative
+                    familyLife                    Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       10       13.16            10        13.16
+                    disagree a little                   15       19.74            25        32.89
+                    neither agree nor disagree          16       21.05            41        53.95
+                    agree a little                      20       26.32            61        80.26
+                    agree alot                          15       19.74            76       100.00
+
+                                                 Frequency Missing = 4
+
+                       I like to provide my children with things that I didn't have as a child.
+
+                                                                           Cumulative    Cumulative
+                    provide                       Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        9       12.00             9        12.00
+                    disagree a little                   20       26.67            29        38.67
+                    neither agree nor disagree          18       24.00            47        62.67
+                    agree a little                      18       24.00            65        86.67
+                    agree alot                          10       13.33            75       100.00
+
+                                                 Frequency Missing = 5
+
+                                I like spending most of my time at home with my family.
+
+                                                                           Cumulative    Cumulative
+                    familyHome                    Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       11       14.86            11        14.86
+                    disagree a little                   10       13.51            21        28.38
+                    neither agree nor disagree          20       27.03            41        55.41
+                    agree a little                      23       31.08            64        86.49
+                    agree alot                          10       13.51            74       100.00
+
+                                                 Frequency Missing = 6
+
+                                         I enjoy spending time with my family.
+
+                                                                           Cumulative    Cumulative
+                    familyTime                    Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       10       13.33            10        13.33
+                    disagree a little                   13       17.33            23        30.67
+                    neither agree nor disagree          25       33.33            48        64.00
+                    agree a little                      16       21.33            64        85.33
+                    agree alot                          11       14.67            75       100.00
+
+                                                 Frequency Missing = 5
+
+                                             I prefer driving luxury cars.
+
+                                                                           Cumulative    Cumulative
+                    luxury                        Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        1        1.33             1         1.33
+                    disagree a little                   13       17.33            14        18.67
+                    neither agree nor disagree          49       65.33            63        84.00
+                    agree a little                       8       10.67            71        94.67
+                    agree alot                           4        5.33            75       100.00
+
+                                                 Frequency Missing = 5
+
+                                            I normally buy brand new cars.
+
+                                                                           Cumulative    Cumulative
+                    new                           Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        3        3.90             3         3.90
+                    disagree a little                   12       15.58            15        19.48
+                    neither agree nor disagree          36       46.75            51        66.23
+                    agree a little                      25       32.47            76        98.70
+                    agree alot                           1        1.30            77       100.00
+
+                                                 Frequency Missing = 3
+
+                   The technologies offered in a car’s dashboard influences my decision to buy it.
+
+                                                                           Cumulative    Cumulative
+                    tech                          Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        2        2.56             2         2.56
+                    disagree a little                   19       24.36            21        26.92
+                    neither agree nor disagree          39       50.00            60        76.92
+                    agree a little                      18       23.08            78       100.00
+
+                                                 Frequency Missing = 2
+
+                                     I choose a car mainly on the basis of looks.
+
+                                                                           Cumulative    Cumulative
+                    carLooks                      Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        2        2.63             2         2.63
+                    disagree a little                   19       25.00            21        27.63
+                    neither agree nor disagree          33       43.42            54        71.05
+                    agree a little                      21       27.63            75        98.68
+                    agree alot                           1        1.32            76       100.00
+
+                                                 Frequency Missing = 4

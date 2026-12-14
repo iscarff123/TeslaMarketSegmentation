@@ -1,0 +1,336 @@
+                                                   The Jenner System               20:03 Monday, December 14, 2026     1
+
+                                                   The FREQ Procedure
+
+                                    Family life is the most important thing to me.
+
+                                                                           Cumulative    Cumulative
+                    familyLife                    Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       10       13.16            10        13.16
+                    disagree a little                   15       19.74            25        32.89
+                    neither agree nor disagree          16       21.05            41        53.95
+                    agree a little                      20       26.32            61        80.26
+                    agree alot                          15       19.74            76       100.00
+
+                                                 Frequency Missing = 4
+
+                       I like to provide my children with things that I didn't have as a child.
+
+                                                                           Cumulative    Cumulative
+                    provide                       Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        9       12.00             9        12.00
+                    disagree a little                   20       26.67            29        38.67
+                    neither agree nor disagree          18       24.00            47        62.67
+                    agree a little                      18       24.00            65        86.67
+                    agree alot                          10       13.33            75       100.00
+
+                                                 Frequency Missing = 5
+
+                                I like spending most of my time at home with my family.
+
+                                                                           Cumulative    Cumulative
+                    familyHome                    Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       11       14.86            11        14.86
+                    disagree a little                   10       13.51            21        28.38
+                    neither agree nor disagree          20       27.03            41        55.41
+                    agree a little                      23       31.08            64        86.49
+                    agree alot                          10       13.51            74       100.00
+
+                                                 Frequency Missing = 6
+
+                                         I enjoy spending time with my family.
+
+                                                                           Cumulative    Cumulative
+                    familyTime                    Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       10       13.33            10        13.33
+                    disagree a little                   13       17.33            23        30.67
+                    neither agree nor disagree          25       33.33            48        64.00
+                    agree a little                      16       21.33            64        85.33
+                    agree alot                          11       14.67            75       100.00
+
+                                                 Frequency Missing = 5
+
+                                             I prefer driving luxury cars.
+
+                                                                           Cumulative    Cumulative
+                    luxury                        Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        1        1.33             1         1.33
+                    disagree a little                   13       17.33            14        18.67
+                    neither agree nor disagree          49       65.33            63        84.00
+                    agree a little                       8       10.67            71        94.67
+                    agree alot                           4        5.33            75       100.00
+
+                                                 Frequency Missing = 5
+
+                                            I normally buy brand new cars.
+
+                                                                           Cumulative    Cumulative
+                    new                           Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        3        3.90             3         3.90
+                    disagree a little                   12       15.58            15        19.48
+                    neither agree nor disagree          36       46.75            51        66.23
+                    agree a little                      25       32.47            76        98.70
+                    agree alot                           1        1.30            77       100.00
+
+                                                 Frequency Missing = 3
+
+                   The technologies offered in a car’s dashboard influences my decision to buy it.
+
+                                                                           Cumulative    Cumulative
+                    tech                          Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        2        2.56             2         2.56
+                    disagree a little                   19       24.36            21        26.92
+                    neither agree nor disagree          39       50.00            60        76.92
+                    agree a little                      18       23.08            78       100.00
+
+                                                 Frequency Missing = 2
+
+                                     I choose a car mainly on the basis of looks.
+
+                                                                           Cumulative    Cumulative
+                    carLooks                      Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        2        2.63             2         2.63
+                    disagree a little                   19       25.00            21        27.63
+                    neither agree nor disagree          33       43.42            54        71.05
+                    agree a little                      21       27.63            75        98.68
+                    agree alot                           1        1.32            76       100.00
+
+                                                 Frequency Missing = 4
+
+                        Advertising helps me learn about the products companies have to offer.
+
+                                                                           Cumulative    Cumulative
+                    advLearn                      Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       15       20.27            15        20.27
+                    disagree a little                   19       25.68            34        45.95
+                    neither agree nor disagree          20       27.03            54        72.97
+                    agree a little                      11       14.86            65        87.84
+                    agree alot                           9       12.16            74       100.00
+
+                                                 Frequency Missing = 6
+
+                                       I love to buy new gadgets and appliances.
+
+                                                                           Cumulative    Cumulative
+                    gadgets                       Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                       13       16.88            13        16.88
+                    disagree a little                   20       25.97            33        42.86
+                    neither agree nor disagree          18       23.38            51        66.23
+                    agree a little                      16       20.78            67        87.01
+                    agree alot                          10       12.99            77       100.00
+
+                                                 Frequency Missing = 3
+
+                              I am worried about pollution and congestion caused by cars.
+
+                                                                           Cumulative    Cumulative
+                    pollution                     Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        1        1.33             1         1.33
+                    disagree a little                   23       30.67            24        32.00
+                    neither agree nor disagree          27       36.00            51        68.00
+                    agree a little                      18       24.00            69        92.00
+                    agree alot                           6        8.00            75       100.00
+
+                                                 Frequency Missing = 5
+
+              I am more likely to purchase products I see advertised on a social media/networking website.
+
+                                                                           Cumulative    Cumulative
+                    advSocialMedia                Frequency     Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    disagree alot                        2        2.78             2         2.78
+                    disagree a little                   20       27.78            22        30.56
+                    neither agree nor disagree          31       43.06            53        73.61
+                    agree a little                      15       20.83            68        94.44
+                    agree alot                           4        5.56            72       100.00
+
+                                                 Frequency Missing = 8
+
+                                                      Race = Asian
+
+                                                                   Cumulative    Cumulative
+                             Raceasian    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 58       72.50            58        72.50
+                             Yes                22       27.50            80       100.00
+
+                                                      Race = Black
+
+                                                                   Cumulative    Cumulative
+                             Raceblack    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 68       85.00            68        85.00
+                             Yes                12       15.00            80       100.00
+
+                                                      Race = Other
+
+                                                                   Cumulative    Cumulative
+                             Raceother    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 59       73.75            59        73.75
+                             Yes                21       26.25            80       100.00
+
+                                                      Race = White
+
+                                                                   Cumulative    Cumulative
+                             Racewhite    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 55       68.75            55        68.75
+                             Yes                25       31.25            80       100.00
+
+                                              Next vehicle is new or used?
+
+                                                                    Cumulative    Cumulative
+                            NextVehicle    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Used                 29       53.70            29        53.70
+                            New                  25       46.30            54       100.00
+
+                                                 Frequency Missing = 26
+
+                                                  Visited Chick-Fil-A
+
+                                                                   Cumulative    Cumulative
+                             chickfila    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 50       62.50            50        62.50
+                             Yes                30       37.50            80       100.00
+
+                                            Watch ESPN in the last 7 days?
+
+                                                                Cumulative    Cumulative
+                               espn    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                               No            36       45.00            36        45.00
+                               Yes           44       55.00            80       100.00
+                                                   The Jenner System               20:03 Monday, December 14, 2026     2
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                  2 factors will be retained by the NFACTOR criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 8.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       3.4301       2.2276       0.4288       0.4288
+                              Factor 2       1.2024       0.2234       0.1503       0.5791
+                              Factor 3       0.9790       0.1559       0.1224       0.7014
+                              Factor 4       0.8231       0.2132       0.1029       0.8043
+                              Factor 5       0.6099       0.2228       0.0762       0.8806
+                              Factor 6       0.3871       0.0339       0.0484       0.9289
+                              Factor 7       0.3531       0.1378       0.0441       0.9731
+                              Factor 8       0.2153                    0.0269       1.0000
+
+                                               Scree Plot of Eigenvalues
+
+                         Eigenvalue
+                             3.43 +*
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +        *
+                                  +
+                                  +                 *       *
+                                  +
+                                  +                                  *
+                                  +                                          *        *
+                                  +                                                           *
+                             0.00 +
+                                  +------------------------------------------------------------
+                                   1.00                                                    8.00
+                                   Number
+
+                                                     Factor Pattern
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.84012   -0.04183
+   provide    I like to provide my children with things that I didn't have as a child.             0.81576    0.09896
+   familyHome I like spending most of my time at home with my family.                              0.84986   -0.12408
+   familyTime I enjoy spending time with my family.                                                0.77067    0.28752
+   luxury     I prefer driving luxury cars.                                                       -0.33749   -0.23408
+   new        I normally buy brand new cars.                                                      -0.51153    0.39354
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.     -0.30997    0.83878
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.52053   -0.42377
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  3.4300548  1.2024067
+
+                                     Final Communality Estimates: Total = 4.632461
+              Family life is the most important thing to me.                                        0.7076
+              I like to provide my children with things that I didn't have as a child.              0.6753
+              I like spending most of my time at home with my family.                               0.7376
+              I enjoy spending time with my family.                                                 0.6766
+              I prefer driving luxury cars.                                                         0.1687
+              I normally buy brand new cars.                                                        0.4165
+              The technologies offered in a car’s dashboard influences my decision to buy it.       0.7996
+              I choose a car mainly on the basis of looks.                                          0.4505
+
+                                                Rotation Method: Varimax
+
+                                            Orthogonal Transformation Matrix
+                                                                 1          2
+                                           1               0.84660    0.53223
+                                           2               0.53223   -0.84660
+
+                                                 Rotated Factor Pattern
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.68899    0.48255
+   provide    I like to provide my children with things that I didn't have as a child.             0.74330    0.35039
+   familyHome I like spending most of my time at home with my family.                              0.65345    0.55736
+   familyTime I enjoy spending time with my family.                                                0.80548    0.16675
+   luxury     I prefer driving luxury cars.                                                       -0.41030    0.01855
+   new        I normally buy brand new cars.                                                      -0.22361   -0.60542
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.      0.18400   -0.87509
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.66622    0.08173
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  2.7990419  1.8334195
+
+                                     Final Communality Estimates: Total = 4.632461
+              Family life is the most important thing to me.                                        0.7076
+              I like to provide my children with things that I didn't have as a child.              0.6753
+              I like spending most of my time at home with my family.                               0.7376
+              I enjoy spending time with my family.                                                 0.6766
+              I prefer driving luxury cars.                                                         0.1687
+              I normally buy brand new cars.                                                        0.4165
+              The technologies offered in a car’s dashboard influences my decision to buy it.       0.7996
+              I choose a car mainly on the basis of looks.                                          0.4505
+
+                            Squared Multiple Correlations of the Variables with Each Factor
+                                                   Factor1    Factor2
+                                                    1.0000     1.0000
+
+                                      Scoring Coefficients Estimated by Regression
+
+                                           Standardized Scoring Coefficients
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.18884    0.15981
+   provide    I like to provide my children with things that I didn't have as a child.             0.24515    0.05690
+   familyHome I like spending most of my time at home with my family.                              0.15484    0.21923
+   familyTime I enjoy spending time with my family.                                                0.31748   -0.08286
+   luxury     I prefer driving luxury cars.                                                       -0.18691    0.11245
+   new        I normally buy brand new cars.                                                       0.04794   -0.35646
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.      0.29477   -0.63867
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.31605    0.21760

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-12-14T20:03:50.659266Z",
+  "_captured_run_id": "r_e5c52437b4be4471b707ed509dc124ac",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.RAWDRIVERS has 80 observations and 41 variables.",
+    "NOTE: The data set WORK.DRIVERS has 80 observations and 9 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ]
+}

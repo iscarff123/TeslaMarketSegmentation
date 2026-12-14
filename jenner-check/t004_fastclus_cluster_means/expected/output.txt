@@ -1,0 +1,240 @@
+                                                   The Jenner System               20:03 Monday, December 14, 2026     1
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                  2 factors will be retained by the NFACTOR criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 8.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       3.4301       2.2276       0.4288       0.4288
+                              Factor 2       1.2024       0.2234       0.1503       0.5791
+                              Factor 3       0.9790       0.1559       0.1224       0.7014
+                              Factor 4       0.8231       0.2132       0.1029       0.8043
+                              Factor 5       0.6099       0.2228       0.0762       0.8806
+                              Factor 6       0.3871       0.0339       0.0484       0.9289
+                              Factor 7       0.3531       0.1378       0.0441       0.9731
+                              Factor 8       0.2153                    0.0269       1.0000
+
+                                               Scree Plot of Eigenvalues
+
+                         Eigenvalue
+                             3.43 +*
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +        *
+                                  +
+                                  +                 *       *
+                                  +
+                                  +                                  *
+                                  +                                          *        *
+                                  +                                                           *
+                             0.00 +
+                                  +------------------------------------------------------------
+                                   1.00                                                    8.00
+                                   Number
+
+                                                     Factor Pattern
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.84012   -0.04183
+   provide    I like to provide my children with things that I didn't have as a child.             0.81576    0.09896
+   familyHome I like spending most of my time at home with my family.                              0.84986   -0.12408
+   familyTime I enjoy spending time with my family.                                                0.77067    0.28752
+   luxury     I prefer driving luxury cars.                                                       -0.33749   -0.23408
+   new        I normally buy brand new cars.                                                      -0.51153    0.39354
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.     -0.30997    0.83878
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.52053   -0.42377
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  3.4300548  1.2024067
+
+                                     Final Communality Estimates: Total = 4.632461
+              Family life is the most important thing to me.                                        0.7076
+              I like to provide my children with things that I didn't have as a child.              0.6753
+              I like spending most of my time at home with my family.                               0.7376
+              I enjoy spending time with my family.                                                 0.6766
+              I prefer driving luxury cars.                                                         0.1687
+              I normally buy brand new cars.                                                        0.4165
+              The technologies offered in a car’s dashboard influences my decision to buy it.       0.7996
+              I choose a car mainly on the basis of looks.                                          0.4505
+
+                                                Rotation Method: Varimax
+
+                                            Orthogonal Transformation Matrix
+                                                                 1          2
+                                           1               0.84660    0.53223
+                                           2               0.53223   -0.84660
+
+                                                 Rotated Factor Pattern
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.68899    0.48255
+   provide    I like to provide my children with things that I didn't have as a child.             0.74330    0.35039
+   familyHome I like spending most of my time at home with my family.                              0.65345    0.55736
+   familyTime I enjoy spending time with my family.                                                0.80548    0.16675
+   luxury     I prefer driving luxury cars.                                                       -0.41030    0.01855
+   new        I normally buy brand new cars.                                                      -0.22361   -0.60542
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.      0.18400   -0.87509
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.66622    0.08173
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  2.7990419  1.8334195
+
+                                     Final Communality Estimates: Total = 4.632461
+              Family life is the most important thing to me.                                        0.7076
+              I like to provide my children with things that I didn't have as a child.              0.6753
+              I like spending most of my time at home with my family.                               0.7376
+              I enjoy spending time with my family.                                                 0.6766
+              I prefer driving luxury cars.                                                         0.1687
+              I normally buy brand new cars.                                                        0.4165
+              The technologies offered in a car’s dashboard influences my decision to buy it.       0.7996
+              I choose a car mainly on the basis of looks.                                          0.4505
+
+                            Squared Multiple Correlations of the Variables with Each Factor
+                                                   Factor1    Factor2
+                                                    1.0000     1.0000
+
+                                      Scoring Coefficients Estimated by Regression
+
+                                           Standardized Scoring Coefficients
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.18884    0.15981
+   provide    I like to provide my children with things that I didn't have as a child.             0.24515    0.05690
+   familyHome I like spending most of my time at home with my family.                              0.15484    0.21923
+   familyTime I enjoy spending time with my family.                                                0.31748   -0.08286
+   luxury     I prefer driving luxury cars.                                                       -0.18691    0.11245
+   new        I normally buy brand new cars.                                                       0.04794   -0.35646
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.      0.29477   -0.63867
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.31605    0.21760
+                                                   The Jenner System               20:03 Monday, December 14, 2026     2
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=4  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              4.00000000     5.00000000     4.00000000     2.00000000     1.15529673
+2              2.00000000     1.00000000     3.00000000     3.00000000     1.64343062
+3              2.00000000     4.00000000     2.00000000     3.00000000    -2.08635996
+4              1.00000000     2.00000000     5.00000000     5.00000000    -0.38824777
+
+Criterion Based on Final Seeds = 0.7982
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               22      0.9124            2.8671         3     1.8650
+2               24      0.8001            2.4140         4     1.7963
+3               19      0.7867            2.3574         1     1.8650
+4               15      0.7282            2.5108         2     1.7963
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+advLearn          1.28529      0.84897     0.581636     1.390266
+gadgets           1.29117      0.77635     0.652742     1.879705
+pollution         0.96329      0.75775     0.406304     0.684364
+advSocialMedia      0.91148      0.82832     0.209045     0.264295
+Factor1           1.00000      0.87059     0.286650     0.401837
+OVER-ALL          1.10253      0.81752     0.487606     0.951622
+
+Pseudo F Statistic = 24.11
+Approximate Expected Over-All R-Squared = 0.47494
+Cubic Clustering Criterion = 0.652
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              4.04761905     4.14285714     3.18181818     2.63157895     0.22037964
+2              2.00000000     1.87500000     2.82608696     3.04347826     0.49342613
+3              3.00000000     3.55555556     2.35294118     2.72222222    -0.93735963
+4              1.50000000     1.78571429     4.23076923     3.83333333    -0.11626033
+
+                                              Cluster Standard Deviations                                               
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1             1.023532631    0.910258990    0.732664000    0.830697586    1.029384116
+2             0.836660027    0.740886660    0.777652289    0.877924250    0.759366186
+3             0.766964989    0.704792186    0.785905248    0.826442095    0.842104034
+4             0.650443636    0.699293207    0.725011052    0.717740563    0.835865912
+
+                                                   The Jenner System               20:03 Monday, December 14, 2026     3
+
+------------------------------------------------------ CLUSTER=1 -------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+  Variable       Label                              N            Mean         Std Dev         Minimum         Maximum
+  -------------------------------------------------------------------------------------------------------------------
+  Raceasian      Race = Asian                      22       0.4090909       0.5032363       0.0000000       1.0000000
+  Raceblack      Race = Black                      22       0.1818182       0.3947710       0.0000000       1.0000000
+  Raceother      Race = Other                      22       0.2727273       0.4558423       0.0000000       1.0000000
+  Racewhite      Race = White                      22       0.1363636       0.3512501       0.0000000       1.0000000
+  NextVehicle    Next vehicle is new or used?      18       0.3888889       0.5016313       0.0000000       1.0000000
+  chickfila      Visited Chick-Fil-A               22       0.2727273       0.4558423       0.0000000       1.0000000
+  espn           Watch ESPN in the last 7 days?    22       0.5454545       0.5096472       0.0000000       1.0000000
+  -------------------------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=2 -------------------------------------------------------
+
+  Variable       Label                              N            Mean         Std Dev         Minimum         Maximum
+  -------------------------------------------------------------------------------------------------------------------
+  Raceasian      Race = Asian                      24       0.1666667       0.3806935       0.0000000       1.0000000
+  Raceblack      Race = Black                      24       0.1250000       0.3378320       0.0000000       1.0000000
+  Raceother      Race = Other                      24       0.2500000       0.4423259       0.0000000       1.0000000
+  Racewhite      Race = White                      24       0.4583333       0.5089774       0.0000000       1.0000000
+  NextVehicle    Next vehicle is new or used?      14       0.4285714       0.5135526       0.0000000       1.0000000
+  chickfila      Visited Chick-Fil-A               24       0.2916667       0.4643056       0.0000000       1.0000000
+  espn           Watch ESPN in the last 7 days?    24       0.7083333       0.4643056       0.0000000       1.0000000
+  -------------------------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=3 -------------------------------------------------------
+
+  Variable       Label                              N            Mean         Std Dev         Minimum         Maximum
+  -------------------------------------------------------------------------------------------------------------------
+  Raceasian      Race = Asian                      19       0.2631579       0.4524139       0.0000000       1.0000000
+  Raceblack      Race = Black                      19       0.1052632       0.3153018       0.0000000       1.0000000
+  Raceother      Race = Other                      19       0.3157895       0.4775669       0.0000000       1.0000000
+  Racewhite      Race = White                      19       0.3157895       0.4775669       0.0000000       1.0000000
+  NextVehicle    Next vehicle is new or used?      12       0.7500000       0.4522670       0.0000000       1.0000000
+  chickfila      Visited Chick-Fil-A               19       0.6315789       0.4955946       0.0000000       1.0000000
+  espn           Watch ESPN in the last 7 days?    19       0.5263158       0.5129892       0.0000000       1.0000000
+  -------------------------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=4 -------------------------------------------------------
+
+  Variable       Label                              N            Mean         Std Dev         Minimum         Maximum
+  -------------------------------------------------------------------------------------------------------------------
+  Raceasian      Race = Asian                      15       0.2666667       0.4577377       0.0000000       1.0000000
+  Raceblack      Race = Black                      15       0.2000000       0.4140393       0.0000000       1.0000000
+  Raceother      Race = Other                      15       0.2000000       0.4140393       0.0000000       1.0000000
+  Racewhite      Race = White                      15       0.3333333       0.4879500       0.0000000       1.0000000
+  NextVehicle    Next vehicle is new or used?      10       0.3000000       0.4830459       0.0000000       1.0000000
+  chickfila      Visited Chick-Fil-A               15       0.3333333       0.4879500       0.0000000       1.0000000
+  espn           Watch ESPN in the last 7 days?    15       0.3333333       0.4879500       0.0000000       1.0000000
+  -------------------------------------------------------------------------------------------------------------------
+

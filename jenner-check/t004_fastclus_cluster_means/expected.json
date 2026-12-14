@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-12-14T20:03:50.660321Z",
+  "_captured_run_id": "r_9d7616eda15548b498c9f9434c148b40",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.MYCLUS has 80 observations and 24 variables.",
+    "NOTE: PROCEDURE FASTCLUS used (Total process time):",
+    "NOTE: PROCEDURE MEANS used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ]
+}

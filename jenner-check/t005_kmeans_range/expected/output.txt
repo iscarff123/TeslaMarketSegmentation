@@ -1,0 +1,498 @@
+                                                   The Jenner System               20:03 Monday, December 14, 2026     1
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                  2 factors will be retained by the NFACTOR criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 8.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       3.4301       2.2276       0.4288       0.4288
+                              Factor 2       1.2024       0.2234       0.1503       0.5791
+                              Factor 3       0.9790       0.1559       0.1224       0.7014
+                              Factor 4       0.8231       0.2132       0.1029       0.8043
+                              Factor 5       0.6099       0.2228       0.0762       0.8806
+                              Factor 6       0.3871       0.0339       0.0484       0.9289
+                              Factor 7       0.3531       0.1378       0.0441       0.9731
+                              Factor 8       0.2153                    0.0269       1.0000
+
+                                               Scree Plot of Eigenvalues
+
+                         Eigenvalue
+                             3.43 +*
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +        *
+                                  +
+                                  +                 *       *
+                                  +
+                                  +                                  *
+                                  +                                          *        *
+                                  +                                                           *
+                             0.00 +
+                                  +------------------------------------------------------------
+                                   1.00                                                    8.00
+                                   Number
+
+                                                     Factor Pattern
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.84012   -0.04183
+   provide    I like to provide my children with things that I didn't have as a child.             0.81576    0.09896
+   familyHome I like spending most of my time at home with my family.                              0.84986   -0.12408
+   familyTime I enjoy spending time with my family.                                                0.77067    0.28752
+   luxury     I prefer driving luxury cars.                                                       -0.33749   -0.23408
+   new        I normally buy brand new cars.                                                      -0.51153    0.39354
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.     -0.30997    0.83878
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.52053   -0.42377
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  3.4300548  1.2024067
+
+                                     Final Communality Estimates: Total = 4.632461
+              Family life is the most important thing to me.                                        0.7076
+              I like to provide my children with things that I didn't have as a child.              0.6753
+              I like spending most of my time at home with my family.                               0.7376
+              I enjoy spending time with my family.                                                 0.6766
+              I prefer driving luxury cars.                                                         0.1687
+              I normally buy brand new cars.                                                        0.4165
+              The technologies offered in a car’s dashboard influences my decision to buy it.       0.7996
+              I choose a car mainly on the basis of looks.                                          0.4505
+
+                                                Rotation Method: Varimax
+
+                                            Orthogonal Transformation Matrix
+                                                                 1          2
+                                           1               0.84660    0.53223
+                                           2               0.53223   -0.84660
+
+                                                 Rotated Factor Pattern
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.68899    0.48255
+   provide    I like to provide my children with things that I didn't have as a child.             0.74330    0.35039
+   familyHome I like spending most of my time at home with my family.                              0.65345    0.55736
+   familyTime I enjoy spending time with my family.                                                0.80548    0.16675
+   luxury     I prefer driving luxury cars.                                                       -0.41030    0.01855
+   new        I normally buy brand new cars.                                                      -0.22361   -0.60542
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.      0.18400   -0.87509
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.66622    0.08173
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  2.7990419  1.8334195
+
+                                     Final Communality Estimates: Total = 4.632461
+              Family life is the most important thing to me.                                        0.7076
+              I like to provide my children with things that I didn't have as a child.              0.6753
+              I like spending most of my time at home with my family.                               0.7376
+              I enjoy spending time with my family.                                                 0.6766
+              I prefer driving luxury cars.                                                         0.1687
+              I normally buy brand new cars.                                                        0.4165
+              The technologies offered in a car’s dashboard influences my decision to buy it.       0.7996
+              I choose a car mainly on the basis of looks.                                          0.4505
+
+                            Squared Multiple Correlations of the Variables with Each Factor
+                                                   Factor1    Factor2
+                                                    1.0000     1.0000
+
+                                      Scoring Coefficients Estimated by Regression
+
+                                           Standardized Scoring Coefficients
+                                                                                                   Factor1    Factor2
+   familyLife Family life is the most important thing to me.                                       0.18884    0.15981
+   provide    I like to provide my children with things that I didn't have as a child.             0.24515    0.05690
+   familyHome I like spending most of my time at home with my family.                              0.15484    0.21923
+   familyTime I enjoy spending time with my family.                                                0.31748   -0.08286
+   luxury     I prefer driving luxury cars.                                                       -0.18691    0.11245
+   new        I normally buy brand new cars.                                                       0.04794   -0.35646
+   tech       The technologies offered in a car’s dashboard influences my decision to buy it.      0.29477   -0.63867
+   carLooks   I choose a car mainly on the basis of looks.                                        -0.31605    0.21760
+                                                   The Jenner System               20:03 Monday, December 14, 2026     2
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=2  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              5.00000000     5.00000000     2.00000000     2.00000000     0.78399117
+2              1.00000000     2.00000000     5.00000000     5.00000000    -0.38824777
+
+Criterion Based on Final Seeds = 0.8883
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               40      0.9205            2.7909         2     2.8785
+2               40      0.8780            2.9464         1     2.8785
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+advLearn          1.28529      0.90988     0.505721     1.023151
+gadgets           1.29117      0.89150     0.529539     1.125577
+pollution         0.96329      0.93500     0.070602     0.075966
+advSocialMedia      0.91148      0.82207     0.198022     0.246917
+Factor1           1.00000      0.93194     0.148522     0.174428
+OVER-ALL          1.10253      0.89902     0.357282     0.555892
+
+Pseudo F Statistic = 43.36
+Approximate Expected Over-All R-Squared = 0.22372
+Cubic Clustering Criterion = 7.163
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              3.58974359     3.81578947     2.81578947     2.58333333    -0.41224194
+2              1.77142857     1.94871795     3.32432432     3.38888889     0.35335023
+
+                                              Cluster Standard Deviations                                               
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1             1.018718202    0.925765225    0.865409235    0.731925055    1.028120520
+2             0.770244968    0.856821481    1.001500376    0.903256894    0.841375589
+
+                                                   The Jenner System               20:03 Monday, December 14, 2026     3
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=3  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              2.00000000     1.00000000     3.00000000     3.00000000     1.64343062
+2              2.00000000     4.00000000     2.00000000     3.00000000    -2.08635996
+3              4.00000000     5.00000000     4.00000000     2.00000000     1.15529673
+
+Criterion Based on Final Seeds = 0.8380
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               38      0.8440            2.8627         2     2.6064
+2               21      0.8139            2.8269         3     1.8935
+3               21      0.9113            2.7831         2     1.8935
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+advLearn          1.28529      0.83849     0.586071     1.415871
+gadgets           1.29117      0.75225     0.669493     2.025654
+pollution         0.96329      0.90535     0.140546     0.163529
+advSocialMedia      0.91148      0.88010     0.093932     0.103670
+Factor1           1.00000      0.88895     0.240759     0.317105
+OVER-ALL          1.10253      0.85480     0.429565     0.753049
+
+Pseudo F Statistic = 28.99
+Approximate Expected Over-All R-Squared = 0.39218
+Cubic Clustering Criterion = 1.740
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              1.76470588     1.81081081     3.33333333     3.26470588     0.26761633
+2              3.00000000     3.50000000     2.44444444     2.85000000    -0.93735963
+3              4.10000000     4.20000000     3.14285714     2.61111111     0.22037964
+
+                                              Cluster Standard Deviations                                               
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1             0.780785290    0.700707493    1.014185106    0.863706724    0.828684836
+2             0.725476250    0.688247202    0.855585264    0.933302004    0.842104034
+3             1.020835571    0.894427191    0.727029180    0.849836586    1.029384116
+
+                                                   The Jenner System               20:03 Monday, December 14, 2026     4
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=4  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              4.00000000     5.00000000     4.00000000     2.00000000     1.15529673
+2              2.00000000     1.00000000     3.00000000     3.00000000     1.64343062
+3              2.00000000     4.00000000     2.00000000     3.00000000    -2.08635996
+4              1.00000000     2.00000000     5.00000000     5.00000000    -0.38824777
+
+Criterion Based on Final Seeds = 0.7982
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               22      0.9124            2.8671         3     1.8650
+2               24      0.8001            2.4140         4     1.7963
+3               19      0.7867            2.3574         1     1.8650
+4               15      0.7282            2.5108         2     1.7963
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+advLearn          1.28529      0.84897     0.581636     1.390266
+gadgets           1.29117      0.77635     0.652742     1.879705
+pollution         0.96329      0.75775     0.406304     0.684364
+advSocialMedia      0.91148      0.82832     0.209045     0.264295
+Factor1           1.00000      0.87059     0.286650     0.401837
+OVER-ALL          1.10253      0.81752     0.487606     0.951622
+
+Pseudo F Statistic = 24.11
+Approximate Expected Over-All R-Squared = 0.47494
+Cubic Clustering Criterion = 0.652
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              4.04761905     4.14285714     3.18181818     2.63157895     0.22037964
+2              2.00000000     1.87500000     2.82608696     3.04347826     0.49342613
+3              3.00000000     3.55555556     2.35294118     2.72222222    -0.93735963
+4              1.50000000     1.78571429     4.23076923     3.83333333    -0.11626033
+
+                                              Cluster Standard Deviations                                               
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1             1.023532631    0.910258990    0.732664000    0.830697586    1.029384116
+2             0.836660027    0.740886660    0.777652289    0.877924250    0.759366186
+3             0.766964989    0.704792186    0.785905248    0.826442095    0.842104034
+4             0.650443636    0.699293207    0.725011052    0.717740563    0.835865912
+
+                                                   The Jenner System               20:03 Monday, December 14, 2026     5
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=5  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              4.00000000     3.00000000     5.00000000     2.00000000    -1.20881614
+2              5.00000000     5.00000000     2.00000000     2.00000000     0.78399117
+3              1.00000000     1.00000000     3.00000000     2.00000000    -0.19476988
+4              1.00000000     2.00000000     5.00000000     5.00000000    -0.38824777
+5              2.00000000     4.00000000     2.00000000     3.00000000    -2.08635996
+
+Criterion Based on Final Seeds = 0.7286
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               14      0.7176            2.5578         5     2.1687
+2               16      0.7372            2.1828         5     2.3027
+3               17      0.7449            2.0770         4     1.7022
+4               17      0.8576            2.6329         3     1.7022
+5               16      0.7420            2.2961         1     2.1687
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+advLearn          1.28529      0.69907     0.720383     2.576322
+gadgets           1.29117      0.69117     0.728527     2.683605
+pollution         0.96329      0.74390     0.435870     0.772642
+advSocialMedia      0.91148      0.66109     0.503581     1.014427
+Factor1           1.00000      0.96560     0.140752     0.163808
+OVER-ALL          1.10253      0.76016     0.577516     1.366951
+
+Pseudo F Statistic = 25.63
+Approximate Expected Over-All R-Squared = 0.53867
+Cubic Clustering Criterion = 2.332
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              3.15384615     2.78571429     3.64285714     2.07142857    -0.63715327
+2              4.50000000     4.57142857     2.81250000     2.69230769     0.08018425
+3              1.78571429     1.52941176     2.81250000     2.94117647     0.39443903
+4              1.53333333     2.06250000     3.93333333     4.07142857     0.26820801
+5              2.56250000     3.68750000     2.14285714     3.14285714    -0.25989627
+
+                                              Cluster Standard Deviations                                               
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1             0.688737232    0.699293207    0.744946344    0.615727926    0.822788862
+2             0.632455532    0.646206173    0.655108134    0.480384461    1.113516800
+3             0.892582375    0.624264273    0.750000000    0.747545002    0.683019051
+4             0.639940473    0.853912564    0.961150105    0.730045912    1.040223995
+5             0.629152870    0.602079729    0.534522484    0.662993544    1.126587133
+
+                                                   The Jenner System               20:03 Monday, December 14, 2026     6
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=6  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              2.00000000     4.00000000     2.00000000     3.00000000    -2.08635996
+2              1.00000000     1.00000000     3.00000000     2.00000000    -0.19476988
+3              1.00000000     3.00000000     3.00000000     4.00000000     1.84705599
+4              1.00000000     2.00000000     5.00000000     5.00000000    -0.38824777
+5              4.00000000     3.00000000     5.00000000     2.00000000    -1.20881614
+6              5.00000000     5.00000000     2.00000000     2.00000000     0.78399117
+
+Criterion Based on Final Seeds = 0.6774
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               12      0.7026            2.3192         5     2.1758
+2               14      0.6970            1.7949         4     2.0341
+3               14      0.7800            2.6871         2     2.1430
+4                9      0.5958            1.5759         2     2.0341
+5               15      0.7015            2.2258         1     2.1758
+6               16      0.7372            1.9976         1     2.3683
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+advLearn          1.28529      0.64753     0.763572     3.229623
+gadgets           1.29117      0.69700     0.727762     2.673262
+pollution         0.96329      0.70026     0.507249     1.029422
+advSocialMedia      0.91148      0.68509     0.474844     0.904195
+Factor1           1.00000      0.79189     0.434384     0.767983
+OVER-ALL          1.10253      0.70596     0.632201     1.718873
+
+Pseudo F Statistic = 25.44
+Approximate Expected Over-All R-Squared = 0.58786
+Cubic Clustering Criterion = 3.039
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              2.91666667     3.58333333     2.00000000     3.00000000    -1.09065289
+2              1.50000000     1.35714286     2.92307692     2.76923077     0.33058834
+3              1.83333333     3.00000000     2.83333333     4.00000000     0.84014643
+4              1.50000000     1.66666667     4.37500000     3.75000000    -0.65525871
+5              3.07142857     2.73333333     3.73333333     2.20000000    -0.50490501
+6              4.50000000     4.57142857     2.81250000     2.69230769     0.08018425
+
+                                              Cluster Standard Deviations                                               
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1             0.668557923    0.792961461    0.447213595    0.774596669    0.769896056
+2             0.674199862    0.633323694    0.759554525    0.725011052    0.686092710
+3             0.717740563    0.816496581    0.937436867    0.738548946    0.660482902
+4             0.534522484    0.500000000    0.744023809    0.707106781    0.430700462
+5             0.615727926    0.703731551    0.593616840    0.676123404    0.881281676
+6             0.632455532    0.646206173    0.655108134    0.480384461    1.113516800
+
+                                                   The Jenner System               20:03 Monday, December 14, 2026     7
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=7  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              5.00000000     5.00000000     3.00000000     3.00000000    -1.53402107
+2              1.00000000     1.00000000     3.00000000     2.00000000    -0.19476988
+3              1.00000000     3.00000000     3.00000000     4.00000000     1.84705599
+4              1.00000000     2.00000000     5.00000000     5.00000000    -0.38824777
+5              2.00000000     4.00000000     2.00000000     3.00000000    -2.08635996
+6              3.00000000     3.00000000     3.00000000     1.00000000     0.88318252
+7              4.00000000     3.00000000     5.00000000     2.00000000    -1.20881614
+
+Criterion Based on Final Seeds = 0.6454
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               13      0.6432            1.8776         5     2.3471
+2               14      0.6525            1.8523         4     1.9649
+3               11      0.7819            2.5874         6     2.1277
+4                9      0.5958            1.5759         2     1.9649
+5                8      0.6245            1.8016         1     2.3471
+6               15      0.7207            2.4687         7     1.9954
+7               10      0.6491            1.9519         6     1.9954
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+advLearn          1.28529      0.65339     0.762812     3.216067
+gadgets           1.29117      0.68871     0.737946     2.816006
+pollution         0.96329      0.70557     0.507011     1.028442
+advSocialMedia      0.91148      0.65703     0.524302     1.102173
+Factor1           1.00000      0.63646     0.642581     1.797835
+OVER-ALL          1.10253      0.66870     0.666753     2.000778
+
+Pseudo F Statistic = 24.34
+Approximate Expected Over-All R-Squared = 0.62311
+Cubic Clustering Criterion = 3.064
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1              4.69230769     4.63636364     2.69230769     2.70000000    -0.52367462
+2              1.36363636     1.28571429     2.76923077     3.07692308     0.16060175
+3              1.90000000     3.10000000     2.90000000     4.11111111     1.04001391
+4              1.50000000     1.66666667     4.37500000     3.75000000    -0.65525871
+5              2.75000000     4.00000000     2.00000000     3.42857143    -1.09065289
+6              3.00000000     3.00000000     3.00000000     2.33333333     0.67018029
+7              3.11111111     2.90000000     4.00000000     2.20000000    -1.04489592
+
+                                              Cluster Standard Deviations                                               
+
+Cluster          advLearn        gadgets      pollution advSocialMedia        Factor1
+-------------------------------------------------------------------------------------
+1             0.480384461    0.504524979    0.630425172    0.483045892    0.975864239
+2             0.674199862    0.468807231    0.725011052    0.759554525    0.593412887
+3             0.737864787    0.737864787    0.994428926    0.781735960    0.606560652
+4             0.534522484    0.500000000    0.744023809    0.707106781    0.430700462
+5             0.707106781    0.534522484    0.534522484    0.534522484    0.769896056
+6             0.654653671    1.000000000    0.707106781    0.617213400    0.536168143
+7             0.781735960    0.737864787    0.471404521    0.632455532    0.573698314
+

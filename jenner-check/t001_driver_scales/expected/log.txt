@@ -1,0 +1,194 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock respondents stand in for the fixed-column Experian file read by the original infile */
+5          data rawDrivers;
+6          input myid familyLife_agree_alot familyLife_agree_little familyLife_neither familyLife_disagree_little familyLife_disagree_alot provide_agree_alot provide_agree_little provide_neither provide_disagree_little provide_disagree_alot familyHome_agree_alot familyHome_agree_little familyHome_neither familyHome_disagree_little familyHome_disagree_alot familyTime_agree_alot familyTime_agree_little familyTime_neither familyTime_disagree_little familyTime_disagree_alot luxury_agree_alot luxury_agree_little luxury_neither luxury_disagree_little luxury_disagree_alot new_agree_alot new_agree_little new_neither new_disagree_little new_disagree_alot tech_agree_alot tech_agree_little tech_neither tech_disagree_little tech_disagree_alot carLooks_agree_alot carLooks_agree_little carLooks_neither carLooks_disagree_little carLooks_disagree_alot;
+7          datalines;
+88         ;
+89         run;
+
+NOTE: The data set WORK.RAWDRIVERS has 80 observations and 41 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         /* Now clean up the driver variables */
+92
+93         /* use an array to convert missing values to zeros */
+94         data DriverCleaning;
+95         set rawDrivers;
+96         array missing (8,5)
+97         familyLife_agree_alot
+98         familyLife_agree_little
+99         familyLife_neither
+100        familyLife_disagree_little
+101        familyLife_disagree_alot
+102        provide_agree_alot
+103        provide_agree_little
+104        provide_neither
+105        provide_disagree_little
+106        provide_disagree_alot
+107        familyHome_agree_alot
+108        familyHome_agree_little
+109        familyHome_neither
+110        familyHome_disagree_little
+111        familyHome_disagree_alot
+112        familyTime_agree_alot
+113        familyTime_agree_little
+114        familyTime_neither
+115        familyTime_disagree_little
+116        familyTime_disagree_alot
+117        luxury_agree_alot
+118        luxury_agree_little
+119        luxury_neither
+120        luxury_disagree_little
+121        luxury_disagree_alot
+122        new_agree_alot
+123        new_agree_little
+124        new_neither
+125        new_disagree_little
+126        new_disagree_alot
+127        tech_agree_alot
+128        tech_agree_little
+129        tech_neither
+130        tech_disagree_little
+131        tech_disagree_alot
+132        carLooks_agree_alot
+133        carLooks_agree_little
+134        carLooks_neither
+135        carLooks_disagree_little
+136        carLooks_disagree_alot;
+137
+138        /* Convert missing values to zeros */
+139        do i = 1 to 8;
+140        	do j = 1 to 5;
+141        		if missing(i,j) = . then missing(i,j) = 0;
+142        	end;
+143        end;
+144
+145        /* Make an array for 8 variable sums */
+146        array mysum (8);
+147
+148        /*Make each variable, being sure to ignore zeroes and > 1*/
+149        do k = 1 to 8;
+150        	mysum(k) = missing(k,1) + missing(k,2) + missing(k,3) + missing(k,4) + missing(k,5);
+151        end;
+152
+153        /*Now if the variable is not zero or > 1 create var */
+154        array myvar(8);
+155        do m = 1 to 8;
+156        	if mysum(m) = 1 then
+157        		myvar(m) = (missing(m,1)*5) + (missing(m,2)*4) + (missing(m,3)*3) + (missing(m,4)*2) + (missing(m,5)*1);
+158        	else
+159        		myvar(m) = .;
+160        end;
+161
+162        /* Now make variable names pretty again*/
+163        familyLife = myvar(1);
+164        provide = myvar(2);
+165        familyHome = myvar(3);
+166        familyTime = myvar(4);
+167        luxury = myvar(5);
+168        new = myvar(6);
+169        tech = myvar(7);
+170        carLooks = myvar(8);
+171        run;
+WARNING: The array MISSING has the same name as a function. Parenthesized references to MISSING are array references, not function references, for the rest of the DATA step.
+
+NOTE: There were 80 observations read from the data set WORK.RAWDRIVERS.
+NOTE: The data set WORK.DRIVERCLEANING has 80 observations and 69 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+172
+173        /* Keep only the neccesary variables and give them labels */
+174        data drivers;
+175        set DriverCleaning;
+176        keep myid familyLife provide familyHome familyTime luxury new tech carLooks;
+177
+178        label familyLife = "Family life is the most important thing to me.";
+179        label provide = "I like to provide my children with things that I didn't have as a child.";
+180        label familyHome = "I like spending most of my time at home with my family.";
+181        label familyTime = "I enjoy spending time with my family.";
+182        label luxury = "I prefer driving luxury cars.";
+183        label new = "I normally buy brand new cars.";
+184        label tech = "The technologies offered in a car’s dashboard influences my decision to buy it.";
+185        label carLooks = "I choose a car mainly on the basis of looks.";
+186        run;
+
+NOTE: There were 80 observations read from the data set WORK.DRIVERCLEANING.
+NOTE: The data set WORK.DRIVERS has 80 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+187
+188
+189
+190
+191        /* Create various formats */
+192        proc format;
+193        value GenderScale 0 = "Male"
+194        				  1 = "Female";
+195        run;
+NOTE: Format GENDERSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+196
+197        proc format;
+198        value fivescale 5 = "agree alot"
+199        				4 = "agree a little"
+200        				3 = "neither agree nor disagree"
+201        				2 = "disagree a little"
+202        				1 = "disagree alot";
+203        run;
+NOTE: Format FIVESCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+204
+205        proc format;
+206        value Binaryscale 0 = "No"
+207        				  1 = "Yes";
+208        run;
+NOTE: Format BINARYSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+209
+210        proc format;
+211        value NewUsedScale 0 = "Used"
+212        				   1 = "New";
+213        run;
+NOTE: Format NEWUSEDSCALE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+214
+215
+216
+217        proc freq data=drivers;
+218        tables familyLife provide familyHome familyTime luxury new tech carLooks;
+219        format familyLife provide familyHome familyTime luxury new tech carLooks fivescale.;
+220        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

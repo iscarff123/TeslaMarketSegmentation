@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_driver_scales",
+  "source_file": "Ian_Scarff_iie728_Project.sas",
+  "source_blob_sha": "17148650c0ffecfa35472bdc08534c4ecf3db666",
+  "source_commit": "aefe410094865542190d9a6e1958b25f7a2523b1",
+  "notes": "Driver questions: raw 5-column answer flags collapsed to 1-5 scores by the original array logic, then PROC FREQ with fivescale format. Mock datalines replace the fixed-column infile."
+}

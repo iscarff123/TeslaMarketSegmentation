@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_factor_scores",
+  "source_file": "Ian_Scarff_iie728_Project.sas",
+  "source_blob_sha": "17148650c0ffecfa35472bdc08534c4ecf3db666",
+  "source_commit": "aefe410094865542190d9a6e1958b25f7a2523b1",
+  "notes": "Driver, cluster and descriptor steps, merge by myid, formats, the full PROC FREQ and PROC FACTOR (varimax, 2 factors, scores). Mock datalines replace the infile."
+}
